@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "aivillagers",
+  "version": "${version}",
+  "name": "AI Villagers",
+  "description": "Villagers with AI-driven personality, memory, dialogue and behaviour.",
+  "authors": [
+    "Pacifisty"
+  ],
+  "contact": {
+    "sources": "https://github.com/Pacifisty/minecraft-AI-Villagers-"
+  },
+  "license": "MIT",
+  "icon": "assets/aivillagers/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.aivillagers.aivillagers.AIVillagersMod"
+    ]
+  },
+  "mixins": [
+    "aivillagers.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
