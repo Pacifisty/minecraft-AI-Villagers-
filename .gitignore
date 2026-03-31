@@ -1,0 +1,28 @@
+# Gradle build output
+.gradle/
+build/
+out/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Fabric run dirs
+run/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled classes
+*.class
+*.jar
+
+# Node / Python backend (if co-located)
+node_modules/
+__pycache__/
+*.pyc
+venv/
